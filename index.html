@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="icon" type="image/svg+xml" href="mijnlogos/vonkvisual-icoon-transparant-voor-licht.svg" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/svg+xml" href="mijnlogos/vonkvisual-icoon-transparant-voor-donker.svg" media="(prefers-color-scheme: dark)">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VonkVisual — Demi Vonk · Camjo, Creative Producer, Science Impact</title>
 <meta name="description" content="Demi Vonk: self-shooting camera-journalist, creative producer and science communicator. Adventure, human interest and science stories, worldwide.">
 <meta name="theme-color" content="#0b0b0c">
@@ -20,7 +20,6 @@
 <meta name="twitter:title" content="VonkVisual · Demi Vonk">
 <meta name="twitter:description" content="Self-directing camjo, creative producer and science translator.">
 <meta name="twitter:image" content="https://YOUR-DOMAIN.nl/photos/og-image.jpg">
-<rect width='100' height='100' rx='18' fill='%230b0b0c'/><path d='M58 8 22 56h24l-6 36 38-50H54z' fill='%23d9a31a'/></svg>"><text y='.9em' font-size='90'>⚡</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
@@ -315,7 +314,7 @@ h2{font-size:clamp(32px,5.2vw,80px)}
 @media(max-width:860px){.subgrid{grid-template-columns:1fr;gap:30px}}
 
 /* v7: tighter hero, photo loop, auto-scrolling examples, nav dropdown */
-.hero{min-height:0;padding:92px 28px 0;grid-template-rows:auto auto;gap:18px}
+.hero{min-height:0;padding:92px 28px 0;grid-template-rows:auto;gap:18px}
 .hero-grid{align-self:start;align-items:center;gap:40px}
 .hero .sub{margin-top:12px;gap:8px}
 .hero .roles{font-size:clamp(22px,2.6vw,38px)}
@@ -559,8 +558,8 @@ mark.kw:hover,.fbc mark:hover{background:linear-gradient(#ffe01a,#ffe01a) left b
 @media(prefers-reduced-motion:reduce){.storywrap{transition:none}}
 
 /* v17: calm highlights, bigger section labels, career path, linked role */
-mark.kw,.fbc mark{background:none;color:#fff;font-weight:600;padding:0;border-radius:0;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-color .2s;cursor:default}
-mark.kw:hover,.fbc mark:hover{background:none;color:#fff;text-decoration-color:#f2b705}
+mark.kw,.fbc mark{background:none;color:#fff;font-weight:600;padding:0;border-radius:0;text-decoration:none}
+mark.kw:hover,.fbc mark:hover{background:none;color:#fff}
 :has(>mark.kw){color:#b3b0a8}
 .fbc blockquote p{color:#b3b0a8}
 .label{color:#cfcbc2}
@@ -921,6 +920,104 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 #v-producer .subgrid p:first-of-type{margin-top:0}
 
 .pt.quiet{opacity:.86}
+
+/* v35: mobiele weergave. Geldt alleen op smalle schermen, desktop blijft hetzelfde. */
+@media(hover:none){
+ .tcol:hover{background:none;color:inherit;--tbg:#0b0b0c}
+ .tcol:hover .letter,.tcol:hover .bigq em{color:var(--spark)}
+ .tcol:hover :has(>mark.kw){color:#b3b0a8}
+ .tcol:hover mark.kw{color:#fff}
+ .tcol:hover .ic-d{display:block}.tcol:hover .ic-l{display:none}
+ .tcol:hover .clip{border-color:var(--ink)}
+ .tcol:hover .clip span{background:rgba(243,240,231,.62);color:#0b0b0c}
+}
+@media(max-width:700px){
+ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ section,[id]{scroll-margin-top:76px}
+
+ /* menu: alle vier de links passen naast elkaar */
+ nav{padding:calc(10px + env(safe-area-inset-top,0px)) 16px 4px}
+ nav>div{justify-content:space-between;gap:6px;font-size:10px;letter-spacing:.02em}
+ nav>div>a,nav .dd>a{display:inline-block;padding:8px 0}
+ nav button{top:calc(9px + env(safe-area-inset-top,0px));padding:7px 12px}
+
+ /* bovenkant */
+ .hero{padding:96px 18px 28px}
+ .hero .meta{justify-content:flex-start;gap:2px 14px;font-size:10px}
+ .hero-grid{gap:22px}
+ .herologo{width:100%;margin:0 auto}
+ .hvis{width:calc(100% - 20px);max-width:360px;justify-self:center;margin:0}
+
+ /* contactbalk met grote knop */
+ .cstrip{display:block;padding:14px 16px}
+ .sticker{position:static;display:flex;width:100%;height:auto;margin:0 0 10px;padding:16px;border-radius:99px;transform:none;box-shadow:none;font-size:12px}
+ .sticker:hover,.sticker:focus-visible{transform:none}
+
+ /* secties */
+ section,#specialties{padding:48px 18px}
+ h2 .offset{display:block;margin:0}
+ #specialties h2,h2{line-height:1.02;font-size:34px}
+ .intro{font-size:16px;margin-top:22px!important}
+ .tri{margin-top:32px}
+ .tcol{padding:20px 18px}
+ .tcol .bigq{min-height:0}
+ .tcol .go{padding:8px 0}
+ .tri .reel .clip,.tri .reel .clip:nth-child(n){width:64vw;max-width:260px}
+
+ /* logo's: drie naast elkaar in plaats van een lange rij */
+ .lgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .logo{height:78px}
+ .logo img{padding:8px}
+ .logo span,.logo:nth-child(3n) span{font-size:10.5px;padding:0 4px;overflow-wrap:anywhere}
+
+ /* over mij */
+ .about2{padding:56px 18px}
+ .about2 .tldr{padding:36px 18px 20px}
+ .more{width:100%;justify-content:center}
+
+ /* subpagina's */
+ .sub{padding:104px 18px 48px}
+ .subtop{margin-bottom:24px}
+ .subtop>a,.subtop .tabs a{padding:6px 0}
+ .shead{margin-bottom:24px;padding-bottom:18px}
+ .shead .sublogo{height:auto;width:min(100%,320px)}
+ .sub .quote{margin:56px -18px 0}
+ .subreel{margin-top:20px}
+ .ew,.fbh{margin-top:48px}
+
+ /* programma's: nette tegels in twee kolommen */
+ .pcollage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;height:auto!important}
+ .pcollage .pt{position:static;width:auto!important;height:92px!important;transform:none;font-size:12px!important}
+
+ /* voorbeelden: beeld onder de tekst */
+ #exB .ex.hasth,#exC .ex.hasth,#exC .ex.hasth.tri3{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+ .exth{max-width:none}
+ .exthw.trio{width:262px;margin:6px auto 0}
+ .exh h4{font-size:17px}
+ .ex .d{font-size:14.5px}
+ .tag,.row .t em{display:inline-block;white-space:nowrap}
+ .groups3{gap:44px}
+ .groups3 .ghead p{font-size:15px;line-height:1.55}
+
+ /* feedback en footer */
+ .fbgrid{grid-template-columns:minmax(0,1fr)}
+ .fbc{padding:22px 18px}
+ footer{padding:56px 18px calc(28px + env(safe-area-inset-bottom,0px))}
+}
+
+/* v36: menu "Specialiteiten" klapt uit op tablet en telefoon */
+@media(hover:none){nav a:hover{text-decoration:none}}
+@media(max-width:860px){
+ nav .dd.open .menu{display:block!important}
+ nav .dd>a:after{content:" ▾"}
+ nav .dd.open>a:after{content:" ▴"}
+}
+@media(max-width:700px){
+ nav>div{overflow:visible}
+ nav .dd{position:static}
+ nav .dd .menu{left:0;right:0;width:auto;top:100%;padding:0 10px;white-space:normal}
+ nav .dd .menu a{padding:16px;font-size:13px}
+}
 </style>
 <!-- ANALYTICS: paste the tracking snippet of your analytics tool here (see the instructions Claude gave), e.g. Plausible or Umami. -->
 </head>
@@ -944,7 +1041,6 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 
 <main id="home">
 <header class="hero" id="top">
-  <div class="meta mono"><span>Ter Aar, NL</span><span data-i="m2"></span><span data-i="m3"></span></div>
   <div class="hero-grid">
     <div class="hl">
       <div class="name" id="name"><img class="herologo" src="mijnlogos/vonkvisual-logo-transparant-voor-donker.svg" alt="VonkVisual"></div>
@@ -1015,7 +1111,6 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 
 <div class="about2" id="about">
   <div class="label mono" data-i="l4"></div>
-  <h2 class="abouth" data-i="aboutH"></h2>
   <div class="tldr"><span class="tag mono">TL;DR</span><p data-i="tldr"></p></div>
   <!-- TIMELINE PHOTOS: put small photos in the folder "about" (next to index.html), named about1.jpg ... about9.jpg (the number = the paragraph). For several photos with one paragraph use about1a.jpg, about1b.jpg, about1c.jpg ... Missing ones simply don't show. Add ?debug to the address to see the empty slots. -->
   <div class="aboutinv">
@@ -1067,11 +1162,11 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
   </div>
   <div class="label mono ew" data-i="ew"></div>
   <div id="exB"></div>
-  <div class="label mono ew" data-i="ww"></div>
-  <div class="lgrid" id="wwB"></div>
   <div class="label mono fbh" data-i="fbh"></div>
   <div class="fbbar" id="fbbarB"></div>
   <div class="fbgrid" id="fbB"></div>
+  <div class="label mono ew" data-i="ww"></div>
+  <div class="lgrid" id="wwB"></div>
 </main>
 
 <!-- ===== C · CREATIVE PRODUCER ===== -->
@@ -1088,11 +1183,11 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
   </div>
   <div class="label mono ew" data-i="ew"></div>
   <div id="exC"></div>
-  <div class="label mono ew" data-i="ww"></div>
-  <div class="lgrid" id="wwC"></div>
   <div class="label mono fbh" data-i="fbh"></div>
   <div class="fbbar" id="fbbarC"></div>
   <div class="fbgrid" id="fbC"></div>
+  <div class="label mono ew" data-i="ww"></div>
+  <div class="lgrid" id="wwC"></div>
 </main>
 
 <footer id="contact">
@@ -1482,13 +1577,15 @@ setRibbon();addEventListener('resize',()=>{setRibbon();fitCollage();balanceAll()
 if(location.search.includes('debug'))document.documentElement.classList.add('debug');
 const PREVIEW_SEC=15; /* long files only loop their first 15 seconds on the main page */
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target,v=c._v;if(!v)return;c._vis=e.isIntersecting;
- if(e.isIntersecting){if(!v.getAttribute('src'))v.src=c._f;v.play().catch(()=>{})}else v.pause()}),{threshold:.1,rootMargin:'0px 150px'});
+ clearTimeout(c._rel);
+ if(e.isIntersecting){if(!v.getAttribute('src'))v.src=c._f;v.play().catch(()=>{})}
+ else{v.pause();c._rel=setTimeout(()=>{if(!c._vis&&v.getAttribute('src')){v.removeAttribute('src');v.load()}},1200)}}),{threshold:.1,rootMargin:'0px 150px'});
 document.querySelectorAll('[data-clip]').forEach(c=>{
  const big=c.classList.contains('big'),f='clips/'+c.dataset.clip+'.mp4';
  const v=document.createElement('video');
  v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;v.setAttribute('playsinline','');
- v.autoplay=!big;v.disablePictureInPicture=true;v.preload=big?'metadata':'auto';
- if(!big){v.loop=true;v.setAttribute('loop','')}
+ v.autoplay=false;v.disablePictureInPicture=true;v.preload=big?'metadata':'auto';
+ if(!big){v.loop=true;v.setAttribute('loop','');v.addEventListener('ended',()=>{v.currentTime=0;v.play().catch(()=>{})})}
  v.addEventListener('loadeddata',()=>{c.classList.add('has')});
  v.addEventListener('canplay',()=>{if(!big&&c._vis)v.play().catch(()=>{})});
  if(!big)v.addEventListener('timeupdate',()=>{if(v.currentTime>PREVIEW_SEC)v.currentTime=0});
@@ -1534,6 +1631,13 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)closeReel()});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-goto]');if(!a)return;e.preventDefault();
  const go=()=>{const el=document.getElementById(a.dataset.goto);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2000)}};
  const pg=a.dataset.page;if(pg&&location.hash!=='#'+pg){location.hash=pg;setTimeout(go,150)}else go()});
+
+/* mobiel menu: tik op "Specialiteiten" om de drie pagina's te tonen */
+(function(){const dd=document.querySelector('nav .dd');if(!dd)return;const t=dd.querySelector(':scope>a'),small=matchMedia('(max-width:860px)');
+ const set=o=>{dd.classList.toggle('open',o);if(small.matches)t.setAttribute('aria-expanded',o);else t.removeAttribute('aria-expanded')};
+ t.addEventListener('click',e=>{if(!small.matches)return;e.preventDefault();set(!dd.classList.contains('open'))});
+ document.addEventListener('click',e=>{if(e.target!==t)set(false)});
+ addEventListener('scroll',()=>{if(dd.classList.contains('open'))set(false)},{passive:true})})();
 </script>
 </body>
 </html>
