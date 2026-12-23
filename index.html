@@ -1031,8 +1031,30 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 #v-privacy p,#v-privacy li{margin:0 0 10px;font-size:15px}
 #v-privacy ul{padding-left:20px}
 #v-privacy a,footer .legal a{color:inherit;text-decoration:underline}
+
+/* v38: fotorij van "Over mij" loopt op smalle schermen door op een nieuwe regel; drie tabbladen naast elkaar */
+@media(max-width:700px){
+ .about2{overflow:hidden}
+ .about2 .aboutinv{gap:16px}
+ .about2 .strip{flex:0 0 100%;min-width:0;flex-wrap:wrap;justify-content:center;row-gap:10px;padding:4px 0}
+ .about2 .aph,.about2 .aph:first-child{margin:0 -4px}
+ .about2 .aph img{width:56px;height:56px}
+ .about2.opened .strip{display:none}
+ .subtop>a{flex-basis:100%}
+ .subtop .tabs{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:6px}
+ .subtop .tabs a{font-size:9.5px;letter-spacing:.02em}
+}
+@media(max-width:340px){
+ nav>div{font-size:9px;letter-spacing:0}
+ .subtop .tabs a{font-size:8.5px;letter-spacing:0}
+}
 </style>
-<!-- ANALYTICS: paste the tracking snippet of your analytics tool here (see the instructions Claude gave), e.g. Plausible or Umami. -->
+<!-- STATISTIEKEN (Umami, zonder cookies). Vul hieronder je Website ID in; zolang dat niet gebeurt, wordt er niets gemeten. -->
+<script>
+(function(){var ID='e3f71cd4-8ff0-45ec-8856-c354bcc2519d';
+ if(!/^[0-9a-f-]{36}$/i.test(ID)||!/^https?:$/.test(location.protocol))return;
+ var s=document.createElement('script');s.defer=true;s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id',ID);document.head.appendChild(s)})();
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1213,9 +1235,9 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 <h3>Welke gegevens en waarom</h3>
 <ul><li>Als je mailt, belt, appt of via LinkedIn contact opneemt: je naam, contactgegevens en bericht. Ik gebruik die om te antwoorden en afspraken te maken (gerechtvaardigd belang, of voorbereiding van een overeenkomst).</li><li>Als je opdrachtgever wordt: contact-, project- en factuurgegevens, om de opdracht uit te voeren en aan de belastingwet te voldoen.</li><li>Bij een bezoek aan de site: je IP-adres wordt door de hostingpartij GitHub gelogd voor de beveiliging (gerechtvaardigd belang).</li></ul>
 <h3>Cookies en video’s</h3>
-<p>Deze site gebruikt geen advertentie- of analysecookies. Alleen je taalkeuze wordt in je eigen browser bewaard. Start je een YouTube-video, dan wordt die vanaf YouTube (Google) geladen; YouTube ontvangt dan onder meer je IP-adres en kan gegevens op je apparaat opslaan.</p>
+<p>Deze site gebruikt geen advertentie- of analysecookies. Voor bezoekstatistieken gebruik ik Umami, zonder cookies: het meet welke pagina’s worden bekeken, hoe ver er wordt gescrold en waarop wordt geklikt, plus algemene gegevens zoals apparaat, browser, land en herkomst. Ik gebruik dit om de site te verbeteren (gerechtvaardigd belang) en kan er niet mee zien wie je bent. Alleen je taalkeuze wordt in je eigen browser bewaard. Start je een YouTube-video, dan wordt die vanaf YouTube (Google) geladen; YouTube ontvangt dan onder meer je IP-adres en kan gegevens op je apparaat opslaan.</p>
 <h3>Delen met anderen</h3>
-<p>Ik verkoop je gegevens niet. Ze komen alleen terecht bij diensten die ik gebruik, zoals GitHub (hosting), Microsoft (e-mail), WhatsApp en LinkedIn, en waar de wet dat vraagt (bijvoorbeeld de Belastingdienst). Sommige van deze diensten verwerken gegevens buiten de EU, met waarborgen zoals het EU-US Data Privacy Framework of standaardcontractbepalingen.</p>
+<p>Ik verkoop je gegevens niet. Ze komen alleen terecht bij diensten die ik gebruik, zoals GitHub (hosting), Umami (statistieken), Microsoft (e-mail), WhatsApp en LinkedIn, en waar de wet dat vraagt (bijvoorbeeld de Belastingdienst). Sommige van deze diensten verwerken gegevens buiten de EU, met waarborgen zoals het EU-US Data Privacy Framework of standaardcontractbepalingen.</p>
 <h3>Bewaartermijn</h3>
 <p>Berichten bewaar ik tot maximaal 12 maanden na het laatste contact. Factuurgegevens bewaar ik 7 jaar, zoals de wet voorschrijft.</p>
 <h3>Jouw rechten</h3>
@@ -1229,9 +1251,9 @@ body.rl-open .dot,body.rl-open .chip{display:none!important}
 <h3>Which data and why</h3>
 <ul><li>If you email, call, message or contact me via LinkedIn: your name, contact details and message. I use them to reply and make arrangements (legitimate interest, or steps towards a contract).</li><li>If you become a client: contact, project and invoice details, to carry out the work and meet tax law.</li><li>When you visit the site: the host, GitHub, logs your IP address for security (legitimate interest).</li></ul>
 <h3>Cookies and videos</h3>
-<p>This site uses no advertising or analytics cookies. Only your language choice is stored in your own browser. When you start a YouTube video it is loaded from YouTube (Google), which then receives your IP address, among other things, and may store data on your device.</p>
+<p>This site uses no advertising or analytics cookies. For visitor statistics I use Umami, without cookies: it measures which pages are viewed, how far people scroll and what they click, plus general data such as device, browser, country and referrer. I use this to improve the site (legitimate interest) and cannot tell who you are from it. Only your language choice is stored in your own browser. When you start a YouTube video it is loaded from YouTube (Google), which then receives your IP address, among other things, and may store data on your device.</p>
 <h3>Sharing</h3>
-<p>I do not sell your data. It only reaches services I use, such as GitHub (hosting), Microsoft (email), WhatsApp and LinkedIn, and authorities where the law requires it (for example the tax office). Some of these services process data outside the EU, with safeguards such as the EU-US Data Privacy Framework or standard contractual clauses.</p>
+<p>I do not sell your data. It only reaches services I use, such as GitHub (hosting), Umami (statistics), Microsoft (email), WhatsApp and LinkedIn, and authorities where the law requires it (for example the tax office). Some of these services process data outside the EU, with safeguards such as the EU-US Data Privacy Framework or standard contractual clauses.</p>
 <h3>Retention</h3>
 <p>I keep messages for up to 12 months after our last contact. Invoice records are kept for 7 years, as the law requires.</p>
 <h3>Your rights</h3>
@@ -1270,7 +1292,7 @@ en:{nSpec:"Specialties",nBackP:"Back",ww:"Worked with",nLogos:"Worked with",nAbo
 heroCap:"Photo loop of me at work goes here",tilt:"Sleeps in<br>tents &amp;<br>hotels",
 roles:"Self-directing <b>camjo</b>, <b>creative producer</b> and <b>science translator</b>.",
 lede:"Driven by <mark class=\"kw\">curiosity</mark> and <mark class=\"kw\">genuine interest</mark>.",
-dA:"Reporter · self-shooting · editor",dB:"Science communication · risk reduction",dC:"Formats · series · shorts",
+dA:"Reporter · self-shooting · editor",dB:"Science translator · science communication",dC:"Formats · series · shorts",
 rB:"Science translator",tabA:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-camjo-icoon-transparant-voor-donker.svg\" alt=\"\">Camjo",tabB:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-science-icoon-transparant-voor-donker.svg\" alt=\"\">Science translator",tabC:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-producer-icoon-transparant-voor-donker.svg\" alt=\"\">Creative producer",
 l1:"My specialties",h1:"One <em>social nerd.</em><br><span class=\"offset\">Three specialties.</span>",
 intro0:"<mark class=\"kw\">Curious, analytical and creative.</mark> I move between <mark class=\"kw\">science, television and creative production</mark>. From grasping complex material and capturing <mark class=\"kw\">human stories</mark> to devising and realising <mark class=\"kw\">original concepts</mark>. Independently from first idea to final product, or as a complement to a team.",
@@ -1309,7 +1331,7 @@ nl:{nBackP:"Terug",nSpec:"Specialiteiten",ww:"Samengewerkt met",nLogos:"Samengew
 heroCap:"Hier komt een fotoloop van mij aan het werk",tilt:"Slaapt in<br>tenten &amp;<br>hotels",
 roles:"Zelf-regisserende <b>camjo</b>, <b>creative producer</b> en <b>wetenschapsvertaler</b>.",
 lede:"Gedreven door <mark class=\"kw\">nieuwsgierigheid</mark> en <mark class=\"kw\">oprechte interesse</mark>.",
-dA:"Verslaggever · zelfregisserend · editor",dB:"Wetenschapscommunicatie · risicovermindering",dC:"Formats · series · shorts",
+dA:"Verslaggever · zelfregisserend · editor",dB:"Wetenschapsvertaler · wetenschapscommunicatie",dC:"Formats · series · shorts",
 rB:"Wetenschapsvertaler",tabA:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-camjo-icoon-transparant-voor-donker.svg\" alt=\"\">Camjo",tabB:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-science-icoon-transparant-voor-donker.svg\" alt=\"\">Wetenschapsvertaler",tabC:"<img class=\"tabic\" src=\"mijnlogos/vonkvisual-producer-icoon-transparant-voor-donker.svg\" alt=\"\">Creative producer",
 l1:"Mijn specialiteiten",h1:"Eén <em>sociale nerd.</em><br><span class=\"offset\">Drie specialiteiten.</span>",
 intro0:"<mark class=\"kw\">Nieuwsgierig, analytisch en creatief.</mark> Ik beweeg me tussen <mark class=\"kw\">wetenschap, televisie en creatieve productie</mark>. Van complexe materie doorgronden en <mark class=\"kw\">menselijke verhalen</mark> vastleggen tot <mark class=\"kw\">originele concepten</mark> bedenken en realiseren. Zelfstandig van eerste idee tot eindproduct, of als aanvulling op een team.",
@@ -1692,6 +1714,18 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-goto]');if
  t.addEventListener('click',e=>{if(!small.matches)return;e.preventDefault();set(!dd.classList.contains('open'))});
  document.addEventListener('click',e=>{if(e.target!==t)set(false)});
  addEventListener('scroll',()=>{if(dd.classList.contains('open'))set(false)},{passive:true})})();
+
+/* statistieken: hoe ver wordt er gescrold, welke blokken worden gezien, welke subpagina's bezocht */
+(function(){const page=()=>{const h=location.hash.slice(1);return ['camjo','science','producer','privacy'].includes(h)?h:'home'};
+ let seen=new Set(),wait=0;
+ const once=(k,n,p)=>{if(window.umami&&!seen.has(k)){seen.add(k);track(n,p)}};
+ function meet(){wait=0;const pg=page(),max=document.documentElement.scrollHeight-innerHeight;
+  if(scrollY>0&&max>0)[25,50,75,100].forEach(d=>{if(scrollY/max*100>=d-1)once(pg+d,'scroll_'+d,{page:pg})});
+  [['#specialties','specialiteiten'],['.lgrid','samengewerkt_met'],['.about2','over_mij'],['.fbgrid','feedback'],['footer','contact']].forEach(([q,n])=>{
+   document.querySelectorAll(q).forEach(el=>{const r=el.getBoundingClientRect();if(r.height&&r.top<innerHeight*.6&&r.bottom>innerHeight*.4||n==='contact'&&r.height&&r.top<innerHeight-120&&scrollY>0)once(pg+n,'gezien_'+n,{page:pg})})})}
+ const later=()=>{if(!wait)wait=setTimeout(meet,400)};
+ addEventListener('scroll',later,{passive:true});
+ addEventListener('hashchange',()=>{const pg=page();if(window.umami)umami.track(p=>Object.assign({},p,{url:location.pathname+(pg==='home'?'':'#'+pg)}));seen=new Set()})})();
 </script>
 </body>
 </html>
