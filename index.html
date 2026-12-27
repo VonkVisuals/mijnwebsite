@@ -1800,7 +1800,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-goto]');if
  addEventListener('scroll',later,{passive:true});
  addEventListener('hashchange',()=>{const pg=page();if(window.umami)umami.track(p=>Object.assign({},p,{url:location.pathname+(pg==='home'?'':'#'+pg)}));seen=new Set()})})();
 </script>
-<div id="fotobox" role="dialog" aria-modal="true" aria-label="Foto" hidden><img alt=""><button type="button" class="verhaal"></button><button type="button" class="dicht"></button></div>
+<div id="fotobox" role="dialog" aria-modal="true" aria-label="Foto" hidden><img alt=""><button type="button" class="dicht"></button></div>
 <script>
 /* logo's op de startpagina -> bijbehorend voorbeeld (pagina, sleutel van camjo-rij of id van voorbeeld) */
 const LOGO_DOEL={simpelzodiak:['camjo'],tuvalumedia:['camjo'],signalstream:['camjo'],mondaymedia:['camjo'],endemolshine:['camjo'],mediawanskyhigh:['camjo'],wisemonkeys:['camjo'],stuktv:['camjo'],
@@ -1812,15 +1812,11 @@ function naarVoorbeeld(k){const [pg,id]=LOGO_DOEL[k];track('logo_click',{logo:k}
 document.addEventListener('click',e=>{const l=e.target.closest('.logo[data-ex]');if(l)naarVoorbeeld(l.dataset.ex)});
 
 /* over mij: foto groot */
-(function(){const bx=$('fotobox'),im=bx.querySelector('img'),v=bx.querySelector('.verhaal'),d=bx.querySelector('.dicht');let n=0,terug=null;
- const sluit=()=>{bx.hidden=true;document.body.style.overflow='';if(terug)terug.focus({preventScroll:true})};
- function toon(src,nr,van){n=nr;terug=van;im.src=src;const nl=L==='nl';
-  v.textContent=nl?'Lees het verhaal hierbij →':'Read the story →';v.hidden=!nr;d.textContent=nl?'Sluiten':'Close';
-  bx.hidden=false;document.body.style.overflow='hidden';d.focus()}
- /* capture: de kleine foto's openen eerst groot in plaats van direct het verhaal */
- document.addEventListener('click',e=>{const s=e.target.closest('.aph'),t=e.target.closest('.tlp');if(!s&&!t)return;e.stopPropagation();
-  const i=(s||t).querySelector('img');toon(i.currentSrc||i.src,s?+s.dataset.n:0,s)},true);
- v.addEventListener('click',()=>{const nr=n;terug=null;sluit();openAbout(nr)});
+(function(){const bx=$('fotobox'),im=bx.querySelector('img'),d=bx.querySelector('.dicht');
+ const sluit=()=>{bx.hidden=true;document.body.style.overflow=''};
+ /* alleen de foto's binnen het hele verhaal worden groot; de kleine fotootjes openen het verhaal */
+ document.addEventListener('click',e=>{const t=e.target.closest('.tlp');if(!t)return;const i=t.querySelector('img');
+  im.src=i.currentSrc||i.src;d.textContent=L==='nl'?'Sluiten':'Close';bx.hidden=false;document.body.style.overflow='hidden';d.focus({preventScroll:true})});
  bx.addEventListener('click',e=>{if(e.target===bx||e.target===im||e.target===d)sluit()});
  addEventListener('keydown',e=>{if(e.key==='Escape'&&!bx.hidden)sluit()})})();
 
