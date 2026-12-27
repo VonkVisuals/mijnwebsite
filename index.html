@@ -1076,6 +1076,20 @@ html.stil *,html.stil *:before,html.stil *:after{animation-play-state:paused!imp
 html.stil #fx{display:none}
 .logo span{color:#595955}
 footer .foot,footer .foot *{color:#0b0b0c}
+/* uitklapblokjes camjo, klikbare logo's en grote foto's */
+.groups3 .row{cursor:pointer;scroll-margin-top:100px}
+.groups3 .row .t:after{content:" +";font-family:var(--mono);font-size:.8em}
+.groups3 .row[aria-expanded=true] .t:after{content:" −"}
+.groups3 .row.flash{box-shadow:inset 0 0 0 2px var(--spark)}
+.rowtxt{padding:12px 14px 16px;border-left:3px solid var(--spark);background:#ffffff0d}
+.rowtxt p{margin:0;font-size:15px;line-height:1.55;white-space:pre-line}
+.logo[data-ex]{cursor:pointer}
+.tlp{cursor:pointer}
+#fotobox{position:fixed;inset:0;z-index:95;background:#000e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
+#fotobox[hidden]{display:none}
+#fotobox,#fotobox img{cursor:zoom-out!important}#fotobox button{cursor:pointer!important}
+#fotobox img{max-width:min(900px,92vw);max-height:76vh;object-fit:contain}
+#fotobox button{background:none;border:1px solid #fff8;color:#fff;font:inherit;padding:8px 16px;border-radius:99px;cursor:pointer}
 </style>
 <!-- STATISTIEKEN (Umami, zonder cookies). Vul hieronder je Website ID in; zolang dat niet gebeurt, wordt er niets gemeten. -->
 <script>
@@ -1302,7 +1316,7 @@ footer .foot,footer .foot *{color:#0b0b0c}
 </main>
 
 <footer id="contact">
-    <p class="coffee" data-i="fCoffee">Koffie plannen? Korte brainstorm? Let’s connect!</p>
+    <p class="coffee" data-i="fCoffee">Wil je weten wat ik voor jou kan doen?</p>
   <div class="cbar" role="navigation" aria-label="Contact">
     <a class="cb" href="mailto:vonkvisual@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 7 9 6.5L21 7"/></svg><b class="mono" data-i="cMail">Mail</b><span data-i="cMailS">vonkvisual@outlook.com</span></a>
     <a class="cb" href="#" data-c="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><b class="mono" data-i="cTel">Bel</b><span data-i="cTelS">Klik hier voor direct contact</span></a>
@@ -1365,7 +1379,7 @@ abA:"Choosing one path meant <em>not choosing</em> another. I wanted to live the
 abB:"It turns out it was the curiosity that needed feeding. I’d like to keep doing what I do, discover many more genres, and soak it all up like a sponge.",
 abC:"For universities, private clients and production companies — for YouTube series, social-first, linear TV and the big streamers.",
 tags:"<span>Camjo</span><span>Self-directing</span><span>Pre-edit</span><span>Creative producer</span><span>Science translator</span><span>Night shifts in tents</span><span>Ambulances in deserts</span>",
-fMail:"Letter through the letterbox →",cMail:"Email",cMailS:"vonkvisual@outlook.com",cTel:"Call",cTelS:"Click here for direct contact",cWaS:"Click here to WhatsApp directly",cLiS:"Let’s connect",fCoffee:"Coffee date? Quick brainstorm? Let’s connect!",
+fMail:"Letter through the letterbox →",cMail:"Email",cMailS:"vonkvisual@outlook.com",cTel:"Call",cTelS:"Click here for direct contact",cWaS:"Click here to WhatsApp directly",cLiS:"Let’s connect",fCoffee:"Want to know what I can do for you?",
 words:["Camjo","Creative producer","Science translator","Self-directing","Disaster risk reduction","Storyteller","Spatial engineer","Curious"]},
 nl:{nBackP:"Terug",nSpec:"Specialiteiten",ww:"Samengewerkt met",nLogos:"Samengewerkt met",nAbout:"Over mij",nContact:"Contact",m2:"Wereldwijd aan het werk",m3:"In het veld sinds 2023",
 heroCap:"Hier komt een fotoloop van mij aan het werk",tilt:"Slaapt in<br>tenten &amp;<br>hotels",
@@ -1404,7 +1418,7 @@ abA:"Kiezen voor het één, was vooral <em>niet kiezen</em> voor het ander. Ik w
 abB:"Het was vooral die nieuwsgierigheid die gestild moest worden. Ik hoop te blijven doen wat ik doe, veel meer genres te ontdekken en alles als een spons in me op te nemen.",
 abC:"Voor universiteiten, particulieren en productiehuizen — voor YouTube-series, social first, lineaire tv en de grote streamers.",
 tags:"<span>Camjo</span><span>Zelf-regisserend</span><span>Voormontage</span><span>Creative producer</span><span>Wetenschapsvertaler</span><span>Nachtshifts in tentjes</span><span>Ambulances in woestijnen</span>",
-fMail:"Een brief door de brievenbus →",cMail:"Mail",cMailS:"vonkvisual@outlook.com",cTel:"Bel",cTelS:"Klik hier voor direct contact",cWaS:"Klik hier om direct te whatsappen",cLiS:"Maak contact",fCoffee:"Koffie plannen? Korte brainstorm? Let’s connect!",
+fMail:"Een brief door de brievenbus →",cMail:"Mail",cMailS:"vonkvisual@outlook.com",cTel:"Bel",cTelS:"Klik hier voor direct contact",cWaS:"Klik hier om direct te whatsappen",cLiS:"Maak contact",fCoffee:"Wil je weten wat ik voor jou kan doen?",
 words:["Camjo","Creative producer","Wetenschapsvertaler","Zelf-regisserend","Disaster risk reduction","Verhalenverteller","Spatial engineer","Nieuwsgierig"]}};
 
 const LF={"simpelzodiak": ["simpelzodiak.jpg", "#fe4370"], "tuvalumedia": ["tuvalumedia.jpg", "#ffffff"], "signalstream": ["signalstream.png", "#000000"], "mondaymedia": ["mondaymedia.jpg", "#000000"], "endemolshine": ["endemolshine.png", "#f1efe8"], "mediawanskyhigh": ["mediawanskyhigh.png", "#000000"], "wisemonkeys": ["wisemonkeys.jpg", "#050505"], "stuktv": ["stukTV.png", "#0d0724"], "geoversity": ["geoversity.jpg", "#0a1832"], "ifrc": ["IFRC.png", "#ffffff"], "anticipationhub": ["anticipationhub.jpg", "#ffffff"], "510global": ["510global.jpg", "#fefefe"], "universityoftwente": ["universityoftwente.jpg", "#ffffff"], "itc": ["itc.jpg", "#ffffff"], "esa": ["esa.png", "#ffffff"], "wwa": ["worldweatherattribution.png", "#f1efe8"], "rmit": ["rmit.jpg", "#ffffff"], "ailogo": ["engagementmedia.png", "#ffffff"], "belfius": ["belfius.png", "#ffffff"], "newbe": ["newbe.png", "#ffffff"], "southfields": ["southfields.png", "#ffffff"], "wearefrank": ["wearefrank.png", "#ffffff"], "talpa": ["talpa.png", "#ffffff"], "bam": ["bam.png", "#ffffff"]};
@@ -1430,6 +1444,24 @@ const tile=(k,n,t)=>{const f=LF[k];if(!f)return `<div class="logo" title="${t||n
 const g=v=>(v&&typeof v==='object')?v[L]:v;
 const lt=k=>LF[k]?`<span class="lt" style="background:${LF[k][1]}"><img src="logos/${LF[k][0]}" alt="" loading="lazy"></span>`:'';
 const pre={en:"+ pre-edit",nl:"+ voormontage"};
+/* ==== CAMJO: WAT HEB IK GEDAAN? ====
+   Schrijf per programma je tekst tussen de aanhalingstekens (nl = Nederlands, en = Engels).
+   Gebruik binnen de tekst ’ of ' maar geen ". Leeg = "Tekst volgt binnenkort." */
+const CAMJO_TEKST={
+ "Expeditie Robinson":{nl:"",en:""},
+ "Kamp van Koningsbrugge":{nl:"",en:""},
+ "No Way Back":{nl:"",en:""},
+ "Good Luck Guys":{nl:"",en:""},
+ "Million Dollar Desert":{nl:"",en:""},
+ "The Bicycle Race":{nl:"",en:""},
+ "Roadtrippers":{nl:"",en:""},
+ "Waar de Fuck is STUK":{nl:"",en:""},
+ "Jachtseizoen":{nl:"",en:""},
+ "Grote Gezinnen Grote Vakanties":{nl:"",en:""},
+ "Over de A4":{nl:"",en:""},
+ "Vier handen op één buik":{nl:"",en:""},
+ "De Moeite Waard":{nl:"",en:""},
+};
 const credits=[
  {k:"i",h:{en:"Survival, adventure & competition",nl:"Survival, avontuur & competitie"},p:{en:"Survival, adventure and competition capture the imagination because they push people to their limits. Physical and mental challenges, the fight to survive or the drive to win: under pressure you see what people are made of and how they treat themselves and each other. As a camjo I love to fully immerse myself in the candidates’ world. That sometimes means spending nights in a tent myself, right among the participants. Because the closer I am to their experience, the better I can capture the small moments, the raw conditions and the real emotions. You can always call me for that.",nl:"Survival, avontuur en competitie spreken tot de verbeelding omdat ze mensen tot het uiterste drijven. Fysieke en mentale uitdagingen, de strijd om te overleven of de drang om te winnen: juist onder druk zie je wat mensen in huis hebben en hoe ze met zichzelf en elkaar omgaan. Als camjo leef ik me graag volledig in de wereld van de kandidaten in. Dat betekent soms ook: zelf nachten in een tentje doorbrengen, midden tussen de deelnemers. Want hoe dichter ik op hun belevingswereld zit, hoe beter ik de kleine momenten, de rauwe omstandigheden en de echte emoties kan vastleggen. Daar mag je me altijd voor bellen."},l:[
   ["Expeditie Robinson","SimpelZodiak · RTL 4",null,"simpelzodiak"],["Kamp van Koningsbrugge","Tuvalu Media · AVROTROS",null,"tuvalumedia"],["No Way Back","Signal.Stream · SBS6",null,"signalstream"],["Good Luck Guys","SimpelZodiak · Prime Video",null,"simpelzodiak"],["Million Dollar Desert","Monday Media · NET 5",null,"mondaymedia"]]},
@@ -1460,6 +1492,8 @@ const exC=[
   d:{en:"For Geoversity.io I set up a content calendar based on a content marketing strategy. I handled not only the strategy but also made the videos and took care of publishing. The goal? To get people excited, at a low threshold, about the field of geodata.",nl:"Voor Geoversity.io heb ik een contentkalender opgezet middels een contentmarketingstrategie. Ik verzorgde niet alleen de strategie, maar maakte ook de video’s en zorgde voor publicatie. Het doel? Mensen laagdrempelig enthousiasmeren voor het werkveld van geodata."}},
  {id:"aigel",t:"AI-geletterdheid lesmateriaal",ty:{en:"E-learning videos",nl:"E-learning video’s"},n:"AI-geletterdheid.org",lg:["ailogo"],
   d:{en:"I provide the videos for the online courses of AI-geletterdheid.org. The scripts are already written, but during filming I ask critical questions to make the videos more timeless and even more accessible to a broader audience.",nl:"Voor de online cursussen van AI-geletterdheid.org voorzie ik de video’s. In dit geval liggen de scripts al klaar, maar tijdens de opnames stel ik ook kritische vragen om de video’s tijdlozer én nog toegankelijker te maken voor een breder publiek."}},
+ {id:"belfius",t:"Belfius",ty:{en:"Video series",nl:"Videoreeksen"},n:"Belfius · Jerome BV",lg:["belfius"],
+  d:{en:"For Belfius, in collaboration with Jerome BV, I made several series of videos to put employees and branches in the spotlight in a creative way.",nl:"Voor Belfius maakte ik in samenwerking met Jerome BV meermaals een reeks video’s om medewerkers en filialen op een creatieve manier in het zonnetje te zetten."}},
  {id:"kruidvat",th:"photos/thumbs/kruidvat.jpg",tc:{en:"full video",nl:"volledige video"},t:{en:"A day in the life of a Kruidvat “8 for 7” pair of glasses",nl:"Een dag in het leven van een ‘8 halen, 7 betalen’-bril van de Kruidvat"},link:"https://youtu.be/saWnx8GHmMY?si=nTQcsjWPiHaJSMu5",ty:{en:"Hobby project",nl:"Hobbyproject"},lg:[],
   d:{en:"From a certain age, people go for an “8 for 7” glasses deal at Kruidvat. Nobody thinks about the fate of those glasses after buying them. Follow one for a day.",nl:"Vanaf een bepaalde leeftijd gaat men voor een ‘8 halen, 7 betalen’-brillendeal bij de Kruidvat. Over het lot van deze brillen wordt bij aankoop niet nagedacht. Volg er ’s een voor een dag."}}
  ,{id:"rmit",t:"Social Media Ambassador",ty:{en:"Informative videos",nl:"Informatieve video’s"},n:"RMIT University",lg:["rmit"],
@@ -1587,7 +1621,7 @@ function apply(){
  document.querySelectorAll('#v-privacy [data-l]').forEach(d=>d.hidden=d.dataset.l!==L);
  document.documentElement.lang=L;
  document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=T[L][e.dataset.i]);
- $('groups').innerHTML=`<div class="groups3">${credits.map(gr=>`<div class="group"><div class="ghead"><div class="letter">${gr.k}</div><h3>${gr.h[L]}</h3><p>${gr.p[L]}</p></div>${gr.l.map(r=>`<div class="row" data-chip="${r[1]}"><span class="rt"><span class="t">${r[0]}${r[2]?`<em>${r[2][L]}</em>`:''}</span><span class="net">${r[1]}</span></span></div>`).join('')}</div>`).join('')}</div>`;
+ $('groups').innerHTML=`<div class="groups3">${credits.map(gr=>`<div class="group"><div class="ghead"><div class="letter">${gr.k}</div><h3>${gr.h[L]}</h3><p>${gr.p[L]}</p></div>${gr.l.map((r,j)=>`<div class="row" data-chip="${r[1]}" data-key="${r[3]}" role="button" tabindex="0" aria-expanded="false" aria-controls="rt-${gr.k}-${j}"><span class="rt"><span class="t">${r[0]}${r[2]?`<em>${r[2][L]}</em>`:''}</span><span class="net">${r[1]}</span></span></div><div class="rowtxt" id="rt-${gr.k}-${j}" hidden><p>${(CAMJO_TEKST[r[0]]||{})[L]||(L==='nl'?'Tekst volgt binnenkort.':'Text coming soon.')}</p></div>`).join('')}</div>`).join('')}</div>`;
  WW('wwA',[...credits.flatMap(gr=>gr.l.map(r=>r[3])),'newbe','southfields','talpa']);WW('wwB',[...exB.flatMap(e=>e.lg||[]),'ailogo']);WW('wwC',[...exC.flatMap(e=>e.lg||[]),'itc','belfius','wearefrank','bam','rmit']);renderAbout();renderBridge();renderCollage();renderEx('exB',exB);renderEx('exC',exC);setTimeout(balanceAll,100);renderFb('fbB','fbbarB',fbB);renderFb('fbC','fbbarC',fbC);
  $('lang').innerHTML=L==='en'?'<u>EN</u> / NL':'EN / <u>NL</u>';
  try{localStorage.setItem('lang',L)}catch(e){}
@@ -1787,6 +1821,37 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-goto]');if
  const later=()=>{if(!wait)wait=setTimeout(meet,400)};
  addEventListener('scroll',later,{passive:true});
  addEventListener('hashchange',()=>{const pg=page();if(window.umami)umami.track(p=>Object.assign({},p,{url:location.pathname+(pg==='home'?'':'#'+pg)}));seen=new Set()})})();
+</script>
+<div id="fotobox" role="dialog" aria-modal="true" aria-label="Foto" hidden><img alt=""><button type="button" class="verhaal"></button><button type="button" class="dicht"></button></div>
+<script>
+/* camjo: klik op een voorbeeld = blokje open of dicht */
+function toggleRow(r){const open=r.getAttribute('aria-expanded')!=='true';r.setAttribute('aria-expanded',open);r.nextElementSibling.hidden=!open}
+document.addEventListener('click',e=>{const r=e.target.closest('.groups3 .row');if(r)toggleRow(r)});
+
+/* logo's op de startpagina -> bijbehorend voorbeeld (pagina, sleutel van camjo-rij of id van voorbeeld) */
+const LOGO_DOEL={simpelzodiak:['camjo'],tuvalumedia:['camjo'],signalstream:['camjo'],mondaymedia:['camjo'],endemolshine:['camjo'],mediawanskyhigh:['camjo'],wisemonkeys:['camjo'],stuktv:['camjo'],
+ geoversity:['science','ex-geoversity'],itc:['science','ex-geoversity'],esa:['science','ex-cci'],wwa:['science','ex-wwa'],ifrc:['science','ex-shelter'],anticipationhub:['science','ex-shelter'],'510global':['science','ex-msc'],universityoftwente:['science','ex-msc'],ailogo:['producer','ex-aigel'],talpa:['camjo'],newbe:['camjo'],southfields:['camjo'],wearefrank:['producer'],belfius:['producer','ex-belfius'],rmit:['producer','ex-rmit']};
+[...$('lgA').children].forEach((el,i)=>{const k=LOGOS[i][1];if(!LOGO_DOEL[k])return;el.dataset.ex=k;el.tabIndex=0;el.setAttribute('role','link')});
+function naarVoorbeeld(k){const [pg,id]=LOGO_DOEL[k];track('logo_click',{logo:k});location.hash=pg;
+ setTimeout(()=>{const el=id?document.getElementById(id):document.querySelector('#groups .row[data-key="'+k+'"]');if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2500)},300)}
+document.addEventListener('click',e=>{const l=e.target.closest('.logo[data-ex]');if(l)naarVoorbeeld(l.dataset.ex)});
+
+/* over mij: foto groot */
+(function(){const bx=$('fotobox'),im=bx.querySelector('img'),v=bx.querySelector('.verhaal'),d=bx.querySelector('.dicht');let n=0,terug=null;
+ const sluit=()=>{bx.hidden=true;document.body.style.overflow='';if(terug)terug.focus({preventScroll:true})};
+ function toon(src,nr,van){n=nr;terug=van;im.src=src;const nl=L==='nl';
+  v.textContent=nl?'Lees het verhaal hierbij →':'Read the story →';v.hidden=!nr;d.textContent=nl?'Sluiten':'Close';
+  bx.hidden=false;document.body.style.overflow='hidden';d.focus()}
+ /* capture: de kleine foto's openen eerst groot in plaats van direct het verhaal */
+ document.addEventListener('click',e=>{const s=e.target.closest('.aph'),t=e.target.closest('.tlp');if(!s&&!t)return;e.stopPropagation();
+  const i=(s||t).querySelector('img');toon(i.currentSrc||i.src,s?+s.dataset.n:0,s)},true);
+ v.addEventListener('click',()=>{const nr=n;terug=null;sluit();openAbout(nr)});
+ bx.addEventListener('click',e=>{if(e.target===bx||e.target===im||e.target===d)sluit()});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!bx.hidden)sluit()})})();
+
+addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const t=e.target;
+ if(t.matches('.groups3 .row,.logo[data-ex]')){e.preventDefault();t.click()}});
 </script>
 </body>
 </html>
